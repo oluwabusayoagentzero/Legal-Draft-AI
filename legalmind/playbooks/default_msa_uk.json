@@ -1,0 +1,58 @@
+{
+    "playbook_id": "default-msa-uk",
+    "playbook_name": "MSA / Service Agreement Playbook — UK",
+    "doc_type": "MSA",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "UK",
+    "rules": [
+        {
+            "rule_id": "msa-uk-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Payment Terms",
+            "condition": null,
+            "description": "Must state fees in GBP, payment schedule, and reference Late Payment of Commercial Debts Act 1998 for interest on overdue invoices.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-uk-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Service Scope (SOW)",
+            "condition": null,
+            "description": "Detailed SOW required. Reference Supply of Goods and Services Act 1982 implied terms of reasonable care and skill.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-uk-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Limitation of Liability",
+            "condition": null,
+            "description": "Must comply with UCTA 1977 — cannot exclude liability for death/personal injury or fraud. Exclusion of consequential loss must satisfy reasonableness test.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-uk-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "IP Ownership",
+            "condition": null,
+            "description": "UK CDPA 1988 — contractor retains copyright unless assigned. Must have explicit written assignment or licence.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-uk-005",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Confidentiality (NDA)",
+            "condition": null,
+            "description": "Include mutual NDA with GDPR data processing obligations if personal data is shared.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-uk-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Specify 'Laws of England and Wales' with exclusive jurisdiction of English courts.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "playbook_id": "default-lease-ng",
+    "playbook_name": "Lease Agreement Playbook — Nigeria",
+    "doc_type": "Lease",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "Nigeria",
+    "rules": [
+        {
+            "rule_id": "lease-ng-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Rent & Payment",
+            "condition": null,
+            "description": "Must state rent amount in Naira, payment frequency, and accepted payment methods. Reference Lagos Tenancy Law if applicable.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-ng-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Lease Duration",
+            "condition": null,
+            "description": "Must specify lease start date, duration, and whether it auto-renews or expires. Lagos Tenancy Law requires written notice for renewal.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-ng-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Security Deposit",
+            "condition": null,
+            "description": "State deposit amount, conditions for return, and timeline for refund after lease ends.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "lease-ng-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Maintenance",
+            "condition": null,
+            "description": "Clearly allocate maintenance responsibilities between landlord and tenant. Structural repairs typically landlord's obligation.",
+            "risk_flag": "MEDIUM"
+        },
+        {
+            "rule_id": "lease-ng-005",
+            "rule_type": "MUST_NOT_INCLUDE",
+            "clause_type": "Early Termination",
+            "condition": "without reasonable notice period",
+            "description": "Early termination without adequate notice (Lagos: 1 month for monthly tenancy) violates Tenancy Law provisions.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "lease-ng-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Specify applicable state tenancy law (e.g., Lagos State Tenancy Law 2011).",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

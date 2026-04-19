@@ -1,0 +1,58 @@
+{
+    "playbook_id": "default-lease-uk",
+    "playbook_name": "Lease Agreement Playbook — UK",
+    "doc_type": "Lease",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "UK",
+    "rules": [
+        {
+            "rule_id": "lease-uk-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Rent & Payment",
+            "condition": null,
+            "description": "Must state rent in GBP, payment schedule, and reference Landlord and Tenant Act 1985 obligations.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-uk-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Lease Duration",
+            "condition": null,
+            "description": "Distinguish between AST (assured shorthold tenancy) and longer lease. ASTs require minimum statutory protections.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-uk-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Security Deposit",
+            "condition": null,
+            "description": "Deposit must be protected in a government-approved scheme within 30 days (Housing Act 2004). Must provide prescribed information.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-uk-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Break Clause",
+            "condition": "if lease is longer than 12 months",
+            "description": "Include break clause specifying notice period (minimum 2 months for Section 21). Must comply with Deregulation Act 2015.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "lease-uk-005",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Maintenance",
+            "condition": null,
+            "description": "Landlord must keep structure and exterior in repair (Section 11, Landlord and Tenant Act 1985). Cannot contract out of this.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "lease-uk-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "State 'Laws of England and Wales'. Reference Housing Act 1988/2004 as applicable.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

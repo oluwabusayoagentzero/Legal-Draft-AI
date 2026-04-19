@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "legalmind"
+version = "0.1.0"
+description = "AI-Powered Legal Document Intelligence: Query · Draft · Validate"
+requires-python = ">=3.12"
+
+dependencies = [
+    # Web framework
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "python-multipart>=0.0.18",
+    "sse-starlette>=2.2.1",
+
+    # AI / Agents
+    "pydantic-ai-slim[openai]>=0.1.0",
+    "openai>=1.60.0",
+
+    # Databases
+    "neo4j>=5.27.0",
+    "asyncpg>=0.30.0",
+    "pgvector>=0.3.6",
+
+    # Document parsing
+    "docling>=2.20.0",
+    "python-docx>=1.1.2",
+    "pypdf>=5.0.0",
+
+    # File handling
+    "python-magic>=0.4.27",
+    "httpx>=0.28.0",
+
+    # Logging & Observability
+    "structlog>=24.4.0",
+
+    # Utilities
+    "pydantic>=2.10.0",
+    "python-dotenv>=1.0.1",
+
+    # Chat UI
+    "chainlit>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.9.0",
+    "locust>=2.32.0",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

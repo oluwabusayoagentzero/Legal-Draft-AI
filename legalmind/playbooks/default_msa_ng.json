@@ -1,0 +1,66 @@
+{
+    "playbook_id": "default-msa-ng",
+    "playbook_name": "MSA / Service Agreement Playbook — Nigeria",
+    "doc_type": "MSA",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "Nigeria",
+    "rules": [
+        {
+            "rule_id": "msa-ng-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Payment Terms",
+            "condition": null,
+            "description": "Must state payment amount in Naira or agreed currency, milestones or schedule, and payment terms (net 30/60). Include late payment interest provisions.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-ng-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Service Scope (SOW)",
+            "condition": null,
+            "description": "Scope of work must be clear and specific. Vague scope is the #1 cause of MSA disputes. Reference SOW annexure.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-ng-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "IP Ownership",
+            "condition": null,
+            "description": "Explicitly state who owns deliverable IP. Nigerian Copyright Act does not auto-assign to client. Use assignment or licence language.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-ng-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Limitation of Liability",
+            "condition": null,
+            "description": "Cap liability (typically to fees paid in last 12 months). Exclude indirect, consequential, and punitive damages.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-ng-005",
+            "rule_type": "PREFERRED",
+            "clause_type": "Confidentiality (NDA)",
+            "condition": null,
+            "description": "Include mutual confidentiality with carve-outs for public info, prior knowledge, and compelled disclosure.",
+            "risk_flag": "MEDIUM"
+        },
+        {
+            "rule_id": "msa-ng-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Dispute Resolution",
+            "condition": null,
+            "description": "Specify arbitration (Lagos Court of Arbitration recommended) or mediation before litigation.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-ng-007",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Specify Nigerian law. If cross-border, choose a neutral forum acceptable to both parties.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

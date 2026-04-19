@@ -1,0 +1,66 @@
+{
+    "playbook_id": "default-msa-us",
+    "playbook_name": "MSA / Service Agreement Playbook — US",
+    "doc_type": "MSA",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "US",
+    "rules": [
+        {
+            "rule_id": "msa-us-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Payment Terms",
+            "condition": null,
+            "description": "State fees in USD, payment net terms, and late payment interest. Include right to suspend services for non-payment.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-us-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Service Scope (SOW)",
+            "condition": null,
+            "description": "SOW must define deliverables, timelines, acceptance criteria, and change order process.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "msa-us-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Indemnification",
+            "condition": null,
+            "description": "Mutual indemnification for IP infringement and third-party claims. Specify defense obligations and insurance requirements.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-us-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Limitation of Liability",
+            "condition": null,
+            "description": "Cap direct damages (typically to fees paid). Exclude consequential damages. Some states limit enforceability of liability caps.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-us-005",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "IP Ownership",
+            "condition": null,
+            "description": "Under US Copyright Act, work-for-hire must be explicitly agreed in writing for independent contractors. Default: contractor retains rights.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-us-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Dispute Resolution",
+            "condition": null,
+            "description": "Specify binding arbitration (AAA or JAMS) or federal/state court jurisdiction. Include governing state law.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "msa-us-007",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Specify state law (Delaware, New York, California are common choices). Consider UCC applicability for goods.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "playbook_id": "default-lease-us",
+    "playbook_name": "Lease Agreement Playbook — US",
+    "doc_type": "Lease",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "US",
+    "rules": [
+        {
+            "rule_id": "lease-us-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Rent & Payment",
+            "condition": null,
+            "description": "Must state rent in USD, due date, late fees, and grace period. Comply with state-specific rent control laws if applicable.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-us-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Lease Duration",
+            "condition": null,
+            "description": "Specify fixed-term or month-to-month. State conversion rules vary by jurisdiction.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "lease-us-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Security Deposit",
+            "condition": null,
+            "description": "Many states cap deposits (e.g., California: 2x monthly rent). Must state return timeline (typically 14-30 days).",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "lease-us-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Maintenance",
+            "condition": null,
+            "description": "Landlord must maintain habitable conditions (implied warranty of habitability). Cannot waive in most states.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "lease-us-005",
+            "rule_type": "MUST_NOT_INCLUDE",
+            "clause_type": "Subletting",
+            "condition": "blanket prohibition without reasonable standard",
+            "description": "Some jurisdictions require landlord to act reasonably in denying sublease requests. Blanket bans may be unenforceable.",
+            "risk_flag": "MEDIUM"
+        },
+        {
+            "rule_id": "lease-us-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Specify state law. Fair Housing Act (federal) always applies. Reference state-specific landlord-tenant statutes.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

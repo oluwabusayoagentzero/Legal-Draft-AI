@@ -1,0 +1,74 @@
+{
+    "playbook_id": "default-employment-ng",
+    "playbook_name": "Employment Contract Playbook — Nigeria",
+    "doc_type": "Employment",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "Nigeria",
+    "rules": [
+        {
+            "rule_id": "emp-ng-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Compensation",
+            "condition": null,
+            "description": "Must specify salary amount, currency (NGN), and payment frequency. Nigerian Labour Act requires clear compensation terms.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "emp-ng-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Termination",
+            "condition": null,
+            "description": "Must include notice period (minimum as per Labour Act) and grounds for termination. Wrongful termination liabilities must be addressed.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "emp-ng-003",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Probation",
+            "condition": null,
+            "description": "If probation applies, must state duration (typically 3-6 months) and confirmation criteria.",
+            "risk_flag": "MEDIUM"
+        },
+        {
+            "rule_id": "emp-ng-004",
+            "rule_type": "NEGOTIATE",
+            "clause_type": "Non-Compete",
+            "condition": null,
+            "description": "Non-compete clauses have limited enforceability in Nigeria. Must be reasonable in scope, geography, and duration (max 12 months recommended).",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-ng-005",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Must specify Nigerian law (federal or state) as governing law.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-ng-006",
+            "rule_type": "PREFERRED",
+            "clause_type": "Confidentiality",
+            "condition": null,
+            "description": "Include confidentiality obligations with clear definition of 'Confidential Information' and survival period post-termination.",
+            "risk_flag": "MEDIUM"
+        },
+        {
+            "rule_id": "emp-ng-007",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Dispute Resolution",
+            "condition": null,
+            "description": "Specify dispute resolution mechanism — mediation before arbitration or litigation. Reference National Industrial Court if applicable.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-ng-008",
+            "rule_type": "PREFERRED",
+            "clause_type": "IP Assignment",
+            "condition": "if role involves creative or technical work",
+            "description": "Work-for-hire IP assignment should be explicit. Nigerian Copyright Act does not automatically assign employee-created IP to employer.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

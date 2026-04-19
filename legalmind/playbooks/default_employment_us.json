@@ -1,0 +1,58 @@
+{
+    "playbook_id": "default-employment-us",
+    "playbook_name": "Employment Contract Playbook — US",
+    "doc_type": "Employment",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "US",
+    "rules": [
+        {
+            "rule_id": "emp-us-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Compensation",
+            "condition": null,
+            "description": "Must state salary/hourly rate, pay frequency, and overtime eligibility (FLSA compliance). Confirm exempt vs non-exempt status.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "emp-us-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Termination",
+            "condition": null,
+            "description": "At-will employment should be explicitly stated if applicable. If not at-will, specify notice period and grounds for termination.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "emp-us-003",
+            "rule_type": "NEGOTIATE",
+            "clause_type": "Non-Compete",
+            "condition": null,
+            "description": "Enforceability varies by state (banned in California, limited in others). Must be reasonable in scope, duration (1-2 years max), and geography.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-us-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "Specify state law (e.g., 'Laws of the State of Delaware'). Federal law applies for FLSA, ADA, Title VII.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-us-005",
+            "rule_type": "PREFERRED",
+            "clause_type": "IP Assignment",
+            "condition": null,
+            "description": "Include explicit IP assignment clause. Note: California Labor Code 2870 limits employer claims on employee inventions created outside work.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-us-006",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Dispute Resolution",
+            "condition": null,
+            "description": "Specify arbitration or litigation. If arbitration, ensure compliance with Federal Arbitration Act. Class action waivers may apply.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}

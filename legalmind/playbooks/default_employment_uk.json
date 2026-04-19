@@ -1,0 +1,66 @@
+{
+    "playbook_id": "default-employment-uk",
+    "playbook_name": "Employment Contract Playbook — UK",
+    "doc_type": "Employment",
+    "version": "1.0",
+    "source": "system",
+    "jurisdiction": "UK",
+    "rules": [
+        {
+            "rule_id": "emp-uk-001",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Compensation",
+            "condition": null,
+            "description": "Must state salary, payment frequency, and confirm compliance with National Minimum Wage Act 1998.",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "emp-uk-002",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Termination",
+            "condition": null,
+            "description": "Must include statutory minimum notice period per Employment Rights Act 1996 (1 week per year of service, up to 12 weeks).",
+            "risk_flag": "CRITICAL"
+        },
+        {
+            "rule_id": "emp-uk-003",
+            "rule_type": "NEGOTIATE",
+            "clause_type": "Non-Compete",
+            "condition": null,
+            "description": "Restrictive covenants must be reasonable in duration (6-12 months typical) and scope. Overly broad restrictions are unenforceable.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-uk-004",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Governing Law",
+            "condition": null,
+            "description": "State 'Laws of England and Wales' (or Scotland/NI as appropriate).",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-uk-005",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Benefits",
+            "condition": null,
+            "description": "Must reference statutory entitlements: 28 days paid holiday, SSP, auto-enrolment pension.",
+            "risk_flag": "HIGH"
+        },
+        {
+            "rule_id": "emp-uk-006",
+            "rule_type": "PREFERRED",
+            "clause_type": "Confidentiality",
+            "condition": null,
+            "description": "Include post-termination confidentiality obligations. Define scope clearly to ensure enforceability.",
+            "risk_flag": "MEDIUM"
+        },
+        {
+            "rule_id": "emp-uk-007",
+            "rule_type": "MUST_INCLUDE",
+            "clause_type": "Dispute Resolution",
+            "condition": null,
+            "description": "Reference Employment Tribunal jurisdiction. Consider ACAS Early Conciliation requirement before tribunal claims.",
+            "risk_flag": "HIGH"
+        }
+    ]
+}
